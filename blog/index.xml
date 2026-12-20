@@ -16,5 +16,12 @@
       <guid>https://amintoorchi.ir/blog/first/first/</guid>
       <description>&lt;p&gt;This is my first post on my web page :))&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Mastodon post: Hello @ Ma...</title>
+      <link>https://amintoorchi.ir/blog/mastodon-post-hello-ma/</link>
+      <pubDate>Wed, 11 Nov 2026 15:26:08 +0000</pubDate>
+      <guid>https://amintoorchi.ir/blog/mastodon-post-hello-ma/</guid>
+      <description>&lt;p&gt;Hello &lt;a&#xA;  href=&#34;https://mastodon.social/@Mastodon&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;@Mastodon&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;git commit -m &amp;quot;init: first post&amp;quot;&lt;/code&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;em&gt;Originally published on &lt;a&#xA;  href=&#34;https://mastodon.social/@amintoorchi/117598504136057148&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Mastodon&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
