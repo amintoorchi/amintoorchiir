@@ -2,10 +2,10 @@
 #   hugo server --config hugo.toml,config-gruvbox.toml
 # or simply `make serve THEME=gruvbox` (see Makefile / notes.txt).
 
-baseURL = "https://jadi.space/"
+baseURL = "https://amintoorchi.ir/"
 locale = "en-US"
-title = "Jadi"
-copyright = "© Jadi Mirmirani"
+title = "4min 7oorchi"
+copyright = "© Amin Toorchi"
 
 enableRobotsTXT = true
 
@@ -19,7 +19,7 @@ enableRobotsTXT = true
   pagerSize = 10
 
 [params]
-  description = "Essential info about Jadi Mirmirani: contact, links and ways to support."
+  description = "Essential info about Amin Toorchi: contact, links and ways to support."
   mainSections = ["blog"]
 
 [[menu.main]]
