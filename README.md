@@ -1,1 +1,1 @@
-A simple website with my links, support and general info data hosted at [jadi.space](https://jadi.space). Built with [Hugo](https://gohugo.io/); see `notes.txt` for the themes being tried and the workflow.
+A simple website with my links, support and general info data hosted at [amintoorchi.ir](https://amintoorchi.ir). Built with [Hugo](https://gohugo.io/); see `notes.txt` for the themes being tried and the workflow.
