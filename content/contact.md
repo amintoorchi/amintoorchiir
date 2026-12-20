@@ -1,5 +1,5 @@
 +++
-title = "Contact Jadi"
+title = "Contact Amin"
 +++
 
 - Email: [amin.tourchie@gmail.com](mailto:amin.tourchie@gmail.com)
