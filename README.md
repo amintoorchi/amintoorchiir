@@ -10,3 +10,12 @@ This project is based on [jadiir](https://github.com/jadijadi/jadiir) by [Jadi M
 The original project was adapted and modified to build my personal website.
 
 Thanks to Jadi for making his work available and allowing me to build upon it.
+
+
+
+## License
+
+- **Content** (text and images in `content/` and `data/`): [CC BY 4.0](LICENSE-CONTENT), unless noted otherwise.
+- **Code** (layouts, scripts, styles and config): [MIT](LICENSE).
+
+Third-party material, including the themes in `themes/` and `_vendor/` and any images or quotes credited to others, keeps its own license.

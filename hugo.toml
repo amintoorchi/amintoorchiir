@@ -5,7 +5,7 @@
 baseURL = "https://amintoorchi.ir/"
 locale = "en-US"
 title = "4min 7oorchi"
-copyright = "© Amin Toorchi"
+copyright = '© Amin Toorchi. Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.'
 
 enableRobotsTXT = true
 
