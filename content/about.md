@@ -1,5 +1,5 @@
 +++
-title = "About Jadi"
+title = "About Amin Toorchi"
 +++
 
-Jadi is me.
+4min Toorchi is me :).

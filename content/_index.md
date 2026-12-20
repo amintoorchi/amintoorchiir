@@ -1,5 +1,5 @@
 +++
-title = "Welcome to Jadi's page"
+title = "Welcome to 4min's page"
 +++
 
-Here you can find some essential info about Jadi Mirmirani. Use the menu on top to navigate.
+Here you can find some essential info about Amin Toorchi. Use the menu on top to navigate.

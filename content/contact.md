@@ -2,12 +2,11 @@
 title = "Contact Jadi"
 +++
 
-- Email: [jadijadi@gmail.com](mailto:jadijadi@gmail.com)
-- Signal: [jadi.19](https://signal.me/#u/jadi.19)
-- Telegram: [@jadijadi](https://t.me/jadijadi)
-- Mastodon: [@jadi@bsd.cafe](https://bsd.cafe/@jadi)
+- Email: [amin.tourchie@gmail.com](mailto:amin.tourchie@gmail.com)
+- Telegram: [@sudo4min](https://t.me/sudo4min)
+- Mastodon: [@amintoorchi@mastodon.social](https://mastodon.social/@amintoorchi)
 
-## PGP public key
+<!--## PGP public key
 
 If you want to send me something encrypted, use this key (RSA 4096, valid until 2029-05-20):
 
@@ -16,4 +15,4 @@ If you want to send me something encrypted, use this key (RSA 4096, valid until 
 
 ```
 curl -s https://jadi.space/jadi.asc | gpg --import
-```
+```-->
