@@ -6,3 +6,7 @@ resources/
 node_modules/
 hugo_stats.json
 public/
+# Python
+.venv/
+__pycache__/
+*.py[cod]
