@@ -14,10 +14,10 @@ theme = "PaperMod"
 
 [[params.socialIcons]]
   name = "mastodon"
-  url = "https://bsd.cafe/@jadi"
+  url = "https://mastodon.social/@amintoorchi"
 [[params.socialIcons]]
   name = "telegram"
-  url = "https://t.me/jadijadi"
+  url = "https://t.me/sudo4min"
 [[params.socialIcons]]
   name = "email"
-  url = "mailto:jadijadi@gmail.com"
+  url = "mailto:amintoorchi@gmail.com"

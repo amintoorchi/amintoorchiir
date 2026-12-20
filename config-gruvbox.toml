@@ -2,13 +2,13 @@
 # A Hugo module, vendored into _vendor/. Needs `npm install` once for fonts, icons and Prism.
 
 [params]
-  author = "Jadi Mirmirani"
+  author = "Amin Toorchi"
   subtitle = ""              # empty: overrides the theme's "Theme Demo" in the homepage <title>
   defaultTheme = "dark"      # dark / light (OS + user preference override)
   themeColor = "orange"      # gray red green yellow blue purple aqua orange
   themeContrast = "medium"   # soft medium hard
   [params.logo]
-    text = "jadi"
+    text = "4min"
     url = "/"
   [params.prism]
     languages = ["markup", "bash"]

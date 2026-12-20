@@ -8,19 +8,15 @@ theme = "archie"
 [[params.social]]
   name = "Mastodon"
   icon = "simple:mastodon"
-  url = "https://bsd.cafe/@jadi"
+  url = "https://mastodon.social/@amintoorchi"
 [[params.social]]
   name = "Telegram"
   icon = "simple:telegram"
-  url = "https://t.me/jadijadi"
-[[params.social]]
-  name = "Signal"
-  icon = "simple:signal"
-  url = "https://signal.me/#u/jadi.19"
+  url = "https://t.me/sudo4min"
 [[params.social]]
   name = "Email"
   icon = "mail"
-  url = "mailto:jadijadi@gmail.com"
+  url = "mailto:amintoorchi@gmail.com"
 
 # Archie-specific layout overrides (homepage content, no bogus dates)
 [[module.mounts]]
