@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://jadi.space/sitemap.xml
+Sitemap: https://amintoorchi.ir/sitemap.xml
