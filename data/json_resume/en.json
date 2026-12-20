@@ -1,12 +1,12 @@
 {
   "basics": {
-    "name": "Jadi Mirmirani",
-    "email": "jadijadi@gmail.com",
-    "url": "https://jadi.space",
+    "name": "Amin Toorchi",
+    "email": "amin.tourchie@gmail.com",
+    "url": "https://amintoorchi.ir",
     "profiles": [
-      { "network": "Mastodon", "username": "@jadi@bsd.cafe", "url": "https://bsd.cafe/@jadi" },
-      { "network": "Telegram", "username": "jadijadi", "url": "https://t.me/jadijadi" },
-      { "network": "Signal", "username": "jadi.19", "url": "https://signal.me/#u/jadi.19" }
+      { "network": "Mastodon", "username": "@amintoorchi@mastodon.social", "url": "https://mastodon.social/@amintoorchi" },
+      { "network": "Telegram", "username": "sudo4min", "url": "https://t.me/sudo4min" },
+      { "network": "Github", "username": "amintoorchi", "url": "https://github.com/amintoorchi" }
     ]
   }
 }
