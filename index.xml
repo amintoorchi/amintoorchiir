@@ -7,7 +7,15 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>© Amin Toorchi</copyright>
+    <lastBuildDate>Sun, 20 Dec 2026 15:51:45 +0330</lastBuildDate>
     <atom:link href="https://amintoorchi.ir/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>First Post ...</title>
+      <link>https://amintoorchi.ir/blog/first/first/</link>
+      <pubDate>Sun, 20 Dec 2026 15:51:45 +0330</pubDate>
+      <guid>https://amintoorchi.ir/blog/first/first/</guid>
+      <description>&lt;h1 id=&#34;this-is-my-first-post-on-my-web-page-&#34;&gt;This is my first post on my web page :))&lt;a href=&#34;#this-is-my-first-post-on-my-web-page-&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h1&gt;</description>
+    </item>
     <item>
       <title>About Amin Toorchi</title>
       <link>https://amintoorchi.ir/about/</link>

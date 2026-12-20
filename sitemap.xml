@@ -2,9 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://amintoorchi.ir/about/</loc>
-  </url><url>
     <loc>https://amintoorchi.ir/blog/</loc>
+    <lastmod>2026-12-20T15:51:45+03:30</lastmod>
+  </url><url>
+    <loc>https://amintoorchi.ir/blog/first/first/</loc>
+    <lastmod>2026-12-20T15:51:45+03:30</lastmod>
+  </url><url>
+    <loc>https://amintoorchi.ir/</loc>
+    <lastmod>2026-12-20T15:51:45+03:30</lastmod>
+  </url><url>
+    <loc>https://amintoorchi.ir/about/</loc>
   </url><url>
     <loc>https://amintoorchi.ir/contact/</loc>
   </url><url>
@@ -13,8 +20,6 @@
     <loc>https://amintoorchi.ir/support/</loc>
   </url><url>
     <loc>https://amintoorchi.ir/tags/</loc>
-  </url><url>
-    <loc>https://amintoorchi.ir/</loc>
   </url><url>
     <loc>https://amintoorchi.ir/wishlist/</loc>
   </url>
