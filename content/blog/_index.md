@@ -1,3 +1,3 @@
 +++
-title = "Blog"
+title = "4min blogs"
 +++

@@ -1,41 +1,28 @@
 +++
-title = "Links"
+title = "4min links"
+toc = true
 +++
 
-## English
+## Personal
 
-- [English YouTube](https://www.youtube.com/geekingjadi)
-- [Substack](https://jadi.substack.com)
-- [English blog on Medium](https://medium.com/@jadi)
-- [GitHub](https://github.com/jadijadi/)
-- [LinkedIn](https://www.linkedin.com/in/jadijadi/)
-- [X / Twitter](https://x.com/jadi)
-- [Mastodon (@jadi@bsd.cafe)](https://bsd.cafe/@jadi)
-- [Nostr profile](https://snort.social/p/npub1c29weetz4uk46vl8ja6a98lxqfsz8e27vsdlcqlp8zeqvmkezyaqlupw98)
-- [LPIC-1 book & videos](https://linux1st.com/)
-- [Support me on Patreon](https://www.patreon.com/jadijadi)
-- [Support me on Buy Me a Coffee](https://www.buymeacoffee.com/jadijadi)
-- [Other ways to support / donate](/support/)
+- [Website](https://amintoorchi.ir)
+- [presentations](https://slides.amintoorchi.ir)
+- [GitHub](https://github.com/amintoorchi)
+- [Mastodon](https://mastodon.social/@amintoorchi)
+- [Telegram] — *Coming soon!*
+- [X ](https://x.com/amintoorchi)
+- [Linkedin ](https://linkedin.com/in/amintoorchi)
 
-## فارسی
+## Projects
 
-<div dir="rtl">
+- [Notive](https://notive.ir)
+- [Chef-box](https://chef-box.ir)
+- [Laravel news cms](https://github.com/amintoorchi/laravel-news-cms)
 
-- [حمایت مالی](/support/)
-- [یوتیوب فارسی](https://www.youtube.com/jadimirmirani)
-- [وبلاگ فارسی جادی دات نت | کیبرد آزاد](https://jadi.net)
-- [کانال تلگرام](https://t.me/jadivarlog)
-- [اینستاگرام](https://www.instagram.com/jadijadinet/)
-- [توییتر](https://twitter.com/jadi)
-- [رادیوگیک / رادیوجادی در اسپاتیفای](https://podcasters.spotify.com/pod/show/radiojadi)
-- [پادکست رادیو جادی / رادیوگیک در کست‌باکس](https://castbox.fm/channel/id343520)
-- [راهنمای گمشده دوچرخه در زندگی](https://bikezen.ir)
-- [لینوکس و زندگی / راهنمای زندگی گیک‌های جوان](https://linuxbook.ir)
-- [فقط برای تفریح / ترجمه کتاب توروالدز در مورد پیدایش لینوکس](https://linuxstory.ir)
-- [گودریدز](https://www.goodreads.com/author/show/14068336._)
+## Elsewhere
 
-</div>
+- [Email](mailto:amin.tourchie@gmail.com)
 
 ---
 
-Also on [linktr.ee/jadijadi](https://linktr.ee/jadijadi).
+Also on [GitHub](https://github.com/amintoorchi/amintoorchiir).

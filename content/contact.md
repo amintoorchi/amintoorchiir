@@ -1,10 +1,16 @@
 +++
-title = "Contact Amin"
+title = "Contact 4min"
 +++
+
+You can reach me through the following channels:
 
 - Email: [amin.tourchie@gmail.com](mailto:amin.tourchie@gmail.com)
 - Telegram: [@sudo4min](https://t.me/sudo4min)
 - Mastodon: [@amintoorchi@mastodon.social](https://mastodon.social/@amintoorchi)
+
+---
+
+Feel free to get in touch!
 
 <!--## PGP public key
 
