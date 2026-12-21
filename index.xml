@@ -1,68 +1,62 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title>Welcome to 4min&#39;s page on 4min 7oorchi</title>
-		<link>https://amintoorchi.ir/</link>
-		<description>Recent content in Welcome to 4min&#39;s page on 4min 7oorchi</description>
-		<generator>Hugo</generator>
-		<language>en-US</language>
-		
-		
-		
-			<copyright>© Amin Toorchi. Content licensed under &lt;a href=&#34;https://creativecommons.org/licenses/by/4.0/&#34; rel=&#34;license&#34;&gt;CC BY 4.0&lt;/a&gt;.</copyright>
-		
-		
-			<lastBuildDate>Sun, 20 Dec 2026 15:51:45 +0330</lastBuildDate>
-		
-			<atom:link href="https://amintoorchi.ir/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>First Post ...</title>
-				<link>https://amintoorchi.ir/blog/first/first/</link>
-				<pubDate>Sun, 20 Dec 2026 15:51:45 +0330</pubDate>
-				<guid>https://amintoorchi.ir/blog/first/first/</guid>
-				<description>&lt;p&gt;This is my first post on my web page :))&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Mastodon post: Hello @ Ma...</title>
-				<link>https://amintoorchi.ir/blog/mastodon-post-hello-ma/</link>
-				<pubDate>Wed, 11 Nov 2026 15:26:08 +0000</pubDate>
-				<guid>https://amintoorchi.ir/blog/mastodon-post-hello-ma/</guid>
-				<description>&lt;p&gt;Hello &lt;a&#xA;  href=&#34;https://mastodon.social/@Mastodon&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;@Mastodon&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;git commit -m &amp;quot;init: first post&amp;quot;&lt;/code&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;em&gt;Originally published on &lt;a&#xA;  href=&#34;https://mastodon.social/@amintoorchi/117598504136057148&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Mastodon&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>About Amin Toorchi</title>
-				<link>https://amintoorchi.ir/about/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://amintoorchi.ir/about/</guid>
-				<description>&lt;p&gt;I&amp;rsquo;m Amin Toorchi, a Computer Software student at the Technical and Vocational University.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;m a developer interested in Linux, BSD, Unix-like systems, and free software. I work primarily with Laravel and PHP, while learning Python and Rust.&lt;/p&gt;&#xA;&lt;p&gt;I enjoy exploring how things work, building software, experimenting with different systems, and learning about the foundations of computing.&lt;/p&gt;&#xA;&lt;p&gt;This website is my little corner of the internet, where I share what I learn, build, and find interesting.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Contact Amin</title>
-				<link>https://amintoorchi.ir/contact/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://amintoorchi.ir/contact/</guid>
-				<description>&lt;ul&gt;&#xA;&lt;li&gt;Email: &lt;a&#xA;  href=&#34;mailto:amin.tourchie@gmail.com&#34;&#xA;  &#xA;  &#xA;&gt;amin.tourchie@gmail.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Telegram: &lt;a&#xA;  href=&#34;https://t.me/sudo4min&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;@sudo4min&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Mastodon: &lt;a&#xA;  href=&#34;https://mastodon.social/@amintoorchi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;@amintoorchi@mastodon.social&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;!--## PGP public key&#xA;&#xA;If you want to send me something encrypted, use this key (RSA 4096, valid until 2029-05-20):&#xA;&#xA;- Fingerprint: `E8EA 412F 8A64 2BD6 D981 3838 DB66 24BC C233 B8A1`&#xA;- Download: [jadi.asc](/jadi.asc)&#xA;&#xA;```&#xA;curl -s https://jadi.space/jadi.asc | gpg --import&#xA;```--&gt;</description>
-			</item>
-			<item>
-				<title>Links</title>
-				<link>https://amintoorchi.ir/links/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://amintoorchi.ir/links/</guid>
-				<description>&lt;h2 id=&#34;english&#34;&gt;English&lt;a href=&#34;#english&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://www.youtube.com/geekingjadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;English YouTube&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://jadi.substack.com&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Substack&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://medium.com/@jadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;English blog on Medium&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://github.com/jadijadi/&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;GitHub&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://www.linkedin.com/in/jadijadi/&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;LinkedIn&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://x.com/jadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;X / Twitter&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://bsd.cafe/@jadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Mastodon (@jadi@bsd.cafe)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://snort.social/p/npub1c29weetz4uk46vl8ja6a98lxqfsz8e27vsdlcqlp8zeqvmkezyaqlupw98&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Nostr profile&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://linux1st.com/&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;LPIC-1 book &amp;amp; videos&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://www.patreon.com/jadijadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Support me on Patreon&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://www.buymeacoffee.com/jadijadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Support me on Buy Me a Coffee&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://amintoorchi.ir/support/&#34;&#xA;  &#xA;  &#xA;&gt;Other ways to support / donate&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;فارسی&#34;&gt;فارسی&lt;a href=&#34;#%d9%81%d8%a7%d8%b1%d8%b3%db%8c&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;div dir=&#34;rtl&#34;&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://amintoorchi.ir/support/&#34;&#xA;  &#xA;  &#xA;&gt;حمایت مالی&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://www.youtube.com/jadimirmirani&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;یوتیوب فارسی&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://jadi.net&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;وبلاگ فارسی جادی دات نت | کیبرد آزاد&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://t.me/jadivarlog&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;کانال تلگرام&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://www.instagram.com/jadijadinet/&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;اینستاگرام&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://twitter.com/jadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;توییتر&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://podcasters.spotify.com/pod/show/radiojadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;رادیوگیک / رادیوجادی در اسپاتیفای&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://castbox.fm/channel/id343520&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;پادکست رادیو جادی / رادیوگیک در کست‌باکس&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://bikezen.ir&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;راهنمای گمشده دوچرخه در زندگی&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://linuxbook.ir&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;لینوکس و زندگی / راهنمای زندگی گیک‌های جوان&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://linuxstory.ir&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;فقط برای تفریح / ترجمه کتاب توروالدز در مورد پیدایش لینوکس&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://www.goodreads.com/author/show/14068336._&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;گودریدز&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Also on &lt;a&#xA;  href=&#34;https://linktr.ee/jadijadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;linktr.ee/jadijadi&lt;/a&gt;.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Support Jadi</title>
-				<link>https://amintoorchi.ir/support/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://amintoorchi.ir/support/</guid>
-				<description>&lt;p&gt;🎁 Prefer sending a gift? See my &lt;a&#xA;  href=&#34;https://amintoorchi.ir/wishlist/&#34;&#xA;  &#xA;  &#xA;&gt;Wish List&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a&#xA;  href=&#34;#patreon&#34;&#xA;  &#xA;  &#xA;&gt;Patreon&lt;/a&gt; is the best option if you are looking for one, so jump there — unless you know something even better ;)&lt;/p&gt;&#xA;&lt;h2 id=&#34;patreon&#34;&gt;Patreon&lt;a href=&#34;#patreon&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Um.. this is not that impressive to convince someone to become a Patreon! :D But &amp;hellip; patreons are the supporters who make things happen in a long run. So here is my &lt;a&#xA;  href=&#34;https://patreon.com/jadijadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Patreon/jadijadi&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;buymeacoffee&#34;&gt;BuyMeACoffee&lt;a href=&#34;#buymeacoffee&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;If you enjoyed / used / liked / or did anything else with my work and you wanted to give back but did not want to be a patreon, you can &lt;a&#xA;  href=&#34;https://buymeacoffee.com/jadijadi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;BuyMeACoffee/jadijadi&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Wish List</title>
-				<link>https://amintoorchi.ir/wishlist/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://amintoorchi.ir/wishlist/</guid>
-				<description>&lt;p&gt;If you&amp;rsquo;d like to surprise me with a gift, here are some ideas. If you decide to buy one, please email me at &lt;strong&gt;&lt;a&#xA;  href=&#34;mailto:jadijadi@gmail.com&#34;&#xA;  &#xA;  &#xA;&gt;jadijadi@gmail.com&lt;/a&gt;&lt;/strong&gt; so I can mark it as reserved and nobody buys the same thing twice. Thank you!&lt;/p&gt;&#xA;&lt;link rel=&#34;stylesheet&#34; href=&#34;https://amintoorchi.ir/css/wishlist.css&#34;&gt;&#xA;&lt;!-- data-csv: the sheet&#39;s &#34;File &gt; Share &gt; Publish to web &gt; CSV&#34; link --&gt;&#xA;&lt;div id=&#34;wishlist&#34; data-csv=&#34;https://docs.google.com/spreadsheets/d/e/2PACX-1vSpcyYGw0zbeiNlm1iublxHOw8uR82xS4_fzrtnErKFHXo_bHCL6P97Wg1caxRxz7gwJQOHzi8rR628/pub?gid=0&amp;single=true&amp;output=csv&#34; data-currency=&#34;$&#34;&gt;&lt;p class=&#34;wl-message&#34;&gt;Loading the list…&lt;/p&gt;&lt;/div&gt;&#xA;&lt;noscript&gt;&lt;p&gt;This list needs JavaScript to load.&lt;/p&gt;&lt;/noscript&gt;&#xA;&lt;script src=&#34;https://amintoorchi.ir/js/wishlist.js&#34; defer&gt;&lt;/script&gt;</description>
-			</item>
-	</channel>
+  <channel>
+    <title>Welcome to 4min&#39;s page on 4min 7oorchi</title>
+    <link>https://amintoorchi.ir/</link>
+    <description>Recent content in Welcome to 4min&#39;s page on 4min 7oorchi</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>© Amin Toorchi. Content licensed under &lt;a href=&#34;https://creativecommons.org/licenses/by/4.0/&#34; rel=&#34;license&#34;&gt;CC BY 4.0&lt;/a&gt;.</copyright>
+    <lastBuildDate>Sun, 20 Dec 2026 15:51:45 +0330</lastBuildDate>
+    <atom:link href="https://amintoorchi.ir/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>First Post ...</title>
+      <link>https://amintoorchi.ir/blog/first/first/</link>
+      <pubDate>Sun, 20 Dec 2026 15:51:45 +0330</pubDate>
+      <guid>https://amintoorchi.ir/blog/first/first/</guid>
+      <description>&lt;p&gt;This is my first post on my web page :))&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mastodon post: Hello @ Ma...</title>
+      <link>https://amintoorchi.ir/blog/mastodon-post-hello-ma/</link>
+      <pubDate>Wed, 11 Nov 2026 15:26:08 +0000</pubDate>
+      <guid>https://amintoorchi.ir/blog/mastodon-post-hello-ma/</guid>
+      <description>&lt;p&gt;Hello &lt;a&#xA;  href=&#34;https://mastodon.social/@Mastodon&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;@Mastodon&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;git commit -m &amp;quot;init: first post&amp;quot;&lt;/code&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;em&gt;Originally published on &lt;a&#xA;  href=&#34;https://mastodon.social/@amintoorchi/117598504136057148&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Mastodon&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>4min links</title>
+      <link>https://amintoorchi.ir/links/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://amintoorchi.ir/links/</guid>
+      <description>&lt;h2 id=&#34;personal&#34;&gt;Personal&lt;a href=&#34;#personal&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://amintoorchi.ir&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Website&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://slides.amintoorchi.ir&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;presentations&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://github.com/amintoorchi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;GitHub&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://mastodon.social/@amintoorchi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Mastodon&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;[Telegram] — &lt;em&gt;Coming soon!&lt;/em&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://x.com/amintoorchi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;X &lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://linkedin.com/in/amintoorchi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Linkedin &lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;projects&#34;&gt;Projects&lt;a href=&#34;#projects&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://notive.ir&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Notive&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://chef-box.ir&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Chef-box&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;https://github.com/amintoorchi/laravel-news-cms&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;Laravel news cms&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;elsewhere&#34;&gt;Elsewhere&lt;a href=&#34;#elsewhere&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a&#xA;  href=&#34;mailto:amin.tourchie@gmail.com&#34;&#xA;  &#xA;  &#xA;&gt;Email&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Also on &lt;a&#xA;  href=&#34;https://github.com/amintoorchi/amintoorchiir&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>4min Wish List</title>
+      <link>https://amintoorchi.ir/wishlist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://amintoorchi.ir/wishlist/</guid>
+      <description>&lt;p&gt;If you&amp;rsquo;d like to surprise me with a gift, here&amp;rsquo;s a list of things I might enjoy.&lt;/p&gt;&#xA;&lt;p&gt;If you decide to get me something, please &lt;a&#xA;  href=&#34;https://amintoorchi.ir/contact/&#34;&#xA;  &#xA;  &#xA;&gt;contact me&lt;/a&gt; so I can mark it as reserved and avoid duplicate gifts.&lt;/p&gt;&#xA;&lt;p&gt;Thank you! :)&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;comming soon!&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+    </item>
+    <item>
+      <title>About Amin Toorchi</title>
+      <link>https://amintoorchi.ir/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://amintoorchi.ir/about/</guid>
+      <description>&lt;h3 id=&#34;about-me&#34;&gt;About me&lt;a href=&#34;#about-me&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;p&gt;I&amp;rsquo;m Amin Toorchi, a Computer Software student at the Technical and Vocational University.&lt;/p&gt;&#xA;&lt;h3 id=&#34;interests&#34;&gt;Interests&lt;a href=&#34;#interests&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;p&gt;I&amp;rsquo;m a developer interested in Linux, BSD, Unix-like systems, and free software. I work primarily with Laravel and PHP, while learning Python and Rust.&lt;/p&gt;&#xA;&lt;h3 id=&#34;what-i-do&#34;&gt;What I do&lt;a href=&#34;#what-i-do&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;p&gt;I enjoy exploring how things work, building software, experimenting with different systems, and learning about the foundations of computing.&lt;/p&gt;&#xA;&lt;h3 id=&#34;this-website&#34;&gt;This website&lt;a href=&#34;#this-website&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;p&gt;This website is my little corner of the internet, where I share what I learn, build, and find interesting.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Contact 4min</title>
+      <link>https://amintoorchi.ir/contact/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://amintoorchi.ir/contact/</guid>
+      <description>&lt;p&gt;You can reach me through the following channels:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Email: &lt;a&#xA;  href=&#34;mailto:amin.tourchie@gmail.com&#34;&#xA;  &#xA;  &#xA;&gt;amin.tourchie@gmail.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Telegram: &lt;a&#xA;  href=&#34;https://t.me/sudo4min&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;@sudo4min&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Mastodon: &lt;a&#xA;  href=&#34;https://mastodon.social/@amintoorchi&#34;&#xA;  &#xA;  &#xA;    class=&#34;link--external&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&#xA;  &#xA;&gt;@amintoorchi@mastodon.social&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Feel free to get in touch!&lt;/p&gt;&#xA;&lt;!--## PGP public key&#xA;&#xA;If you want to send me something encrypted, use this key (RSA 4096, valid until 2029-05-20):&#xA;&#xA;- Fingerprint: `E8EA 412F 8A64 2BD6 D981 3838 DB66 24BC C233 B8A1`&#xA;- Download: [jadi.asc](/jadi.asc)&#xA;&#xA;```&#xA;curl -s https://jadi.space/jadi.asc | gpg --import&#xA;```--&gt;</description>
+    </item>
+    <item>
+      <title>Support 4min</title>
+      <link>https://amintoorchi.ir/support/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://amintoorchi.ir/support/</guid>
+      <description>&lt;p&gt;If you find my work useful, enjoy what I build, or simply want to support what I do, you can support me through the following methods.&lt;/p&gt;&#xA;&lt;p&gt;Every bit of support is appreciated and helps me keep learning, building, and sharing.&lt;/p&gt;&#xA;&lt;!-- ## GitHub Sponsors&#xA;Coming soon!--&gt;&#xA;&lt;h2 id=&#34;buy-me-a-coffee&#34;&gt;Buy Me a Coffee&lt;a href=&#34;#buy-me-a-coffee&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Coming soon!&lt;/p&gt;&#xA;&lt;h2 id=&#34;crypto&#34;&gt;Crypto&lt;a href=&#34;#crypto&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Coming soon!&lt;/p&gt;&#xA;&lt;h2 id=&#34;other-ways-to-support&#34;&gt;Other ways to support&lt;a href=&#34;#other-ways-to-support&#34; class=&#34;post-heading__anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;If you have another way in mind to support my work, feel free to &lt;a&#xA;  href=&#34;https://amintoorchi.ir/contact/&#34;&#xA;  &#xA;  &#xA;&gt;contact me&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
 </rss>
